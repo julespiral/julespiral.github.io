@@ -1,13 +1,13 @@
 {
-  "theme": "art",
-  "titre": "Fragment",
-  "auteur": "Chancay",
-  "date": "1000-1476",
-  "licence": "CC0",
-  "image": "https://www.artic.edu/iiif/2/662f26d6-6992-253c-4401-622f7218d0ac/full/843,/0/default.jpg",
-  "lien": "https://www.artic.edu/artworks/46353",
-  "source": "Art Institute of Chicago",
-  "largeur": 3000,
-  "hauteur": 1836,
-  "jour": "2026-11-27"
+  "theme": "nasa",
+  "titre": "The Edge of Jupiter",
+  "auteur": "NASA (JPL)",
+  "date": "2017-04-19",
+  "licence": "Domaine public",
+  "image": "https://images-assets.nasa.gov/image/PIA21389/PIA21389~orig.jpg",
+  "lien": "https://images.nasa.gov/details/PIA21389",
+  "source": "NASA Image and Video Library",
+  "largeur": 0,
+  "hauteur": 0,
+  "jour": "2026-11-28"
 }
