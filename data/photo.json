@@ -1,13 +1,13 @@
 {
-  "theme": "nasa",
-  "titre": "The Edge of Jupiter",
-  "auteur": "NASA (JPL)",
-  "date": "2017-04-19",
-  "licence": "Domaine public",
-  "image": "https://images-assets.nasa.gov/image/PIA21389/PIA21389~orig.jpg",
-  "lien": "https://images.nasa.gov/details/PIA21389",
-  "source": "NASA Image and Video Library",
-  "largeur": 0,
-  "hauteur": 0,
-  "jour": "2026-11-28"
+  "theme": "art",
+  "titre": "English Left Attack",
+  "auteur": "James Robertson",
+  "date": "1855",
+  "licence": "CC0",
+  "image": "https://www.artic.edu/iiif/2/59fff077-99fb-fbbc-df58-48fe6fdc55c3/full/843,/0/default.jpg",
+  "lien": "https://www.artic.edu/artworks/47867",
+  "source": "Art Institute of Chicago",
+  "largeur": 3000,
+  "hauteur": 2311,
+  "jour": "2026-11-29"
 }
