@@ -64,5 +64,5 @@ disableKinds = ['taxonomy', 'term', 'RSS']
       weight = 4
     [[languages.fr.menus.main]]
       name = 'Mes projets'
-      url = '/fr/#projets'
+      pageRef = '/projets'
       weight = 5
