@@ -1,8 +1,6 @@
 {{- /* Image du jour : data/photo.json, écrit chaque matin par scripts/photo_du_jour.py (workflow photo-du-jour). */ -}}
 {{- with hugo.Data.photo }}
-{{- $fr := eq site.Language.Lang "fr" }}
 <figure class="photo-du-jour">
   <a href="{{ .lien }}" target="_blank" rel="noopener"><img src="{{ .image }}" alt="{{ .titre }}" decoding="async" onerror="this.closest('figure').remove()"></a>
-  <figcaption>{{ if $fr }}Voici l'image du jour, ne soyez pas critique, je la découvre en même temps que vous…{{ else }}Here is today's picture. Don't judge, I'm discovering it at the same time as you…{{ end }}</figcaption>
 </figure>
 {{- end }}
