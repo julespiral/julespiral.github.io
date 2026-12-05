@@ -1,13 +1,13 @@
 {
-  "theme": "nasa",
-  "titre": "Hubble's makes a double galaxy gaze",
-  "auteur": "NASA (GSFC)",
-  "date": "2017-12-08",
-  "licence": "Domaine public",
-  "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000106/GSFC_20171208_Archive_e000106~orig.jpg",
-  "lien": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000106",
-  "source": "NASA Image and Video Library",
-  "largeur": 0,
-  "hauteur": 0,
-  "jour": "2026-12-04"
+  "theme": "art",
+  "titre": "Mary Queen of Scots",
+  "auteur": "Francesco Bartolozzi",
+  "date": "published January 26, 1779",
+  "licence": "CC0",
+  "image": "https://www.artic.edu/iiif/2/00036bcb-d463-b9a4-88d6-da755b7a17cd/full/843,/0/default.jpg",
+  "lien": "https://www.artic.edu/artworks/139052",
+  "source": "Art Institute of Chicago",
+  "largeur": 2082,
+  "hauteur": 3000,
+  "jour": "2026-12-05"
 }
