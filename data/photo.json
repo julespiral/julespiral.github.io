@@ -1,13 +1,13 @@
 {
-  "theme": "nasa",
-  "titre": "What is a Sungrazing Comet? [hd video]",
-  "auteur": "NASA (GSFC)",
-  "date": "2017-12-08",
-  "licence": "Domaine public",
-  "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001302/GSFC_20171208_Archive_e001302~orig.jpg",
-  "lien": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001302",
-  "source": "NASA Image and Video Library",
-  "largeur": 0,
-  "hauteur": 0,
-  "jour": "2026-12-06"
+  "theme": "art",
+  "titre": "Portrait of Luigi Edouardo Rossi, Count Pellegrino",
+  "auteur": "Follower of Jean Auguste Dominique Ingres",
+  "date": "c. 1820",
+  "licence": "CC0",
+  "image": "https://www.artic.edu/iiif/2/b9800e22-0a17-9eb4-ab32-0a3117e9dda2/full/843,/0/default.jpg",
+  "lien": "https://www.artic.edu/artworks/107836",
+  "source": "Art Institute of Chicago",
+  "largeur": 1862,
+  "hauteur": 2250,
+  "jour": "2026-12-07"
 }
