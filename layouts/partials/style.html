@@ -162,6 +162,16 @@ p a, main li a, em { hyphens: manual; -webkit-hyphens: manual; }
   body.accueil .nav-retour, body.accueil nav hr, body.accueil nav li.actif { display: none; }
   body.accueil nav ul#nav-liens { display: flex; flex-direction: column; align-items: center; row-gap: 0.9em; padding: 0 !important; font-size: 1.15rem; }
   body.accueil .page > .contact { display: flex; order: 2; position: static; margin-top: 2.2em; justify-content: center; }
+  /* Un toucher sur le nom affiche « À propos » et « En ce moment » ; « ← Accueil » ramène au menu */
+  body.accueil:has(#moi:target) { display: block; text-align: initial; min-height: 0; }
+  body.accueil:has(#moi:target) main { display: flex; }
+  body.accueil:has(#moi:target) .page { display: block; }
+  body.accueil:has(#moi:target) .page > * { display: revert; }
+  body.accueil:has(#moi:target) .page > h1 { margin: 0 0 0.6em 0; }
+  body.accueil:has(#moi:target) .page > .photo-du-jour { display: none; }
+  body.accueil:has(#moi:target) .page > .contact { display: flex; justify-content: flex-start; margin-top: 2em; }
+  body.accueil:has(#moi:target) nav ul#nav-liens { display: none; }
+  body.accueil:has(#moi:target) .nav-retour { display: inline-block; }
   .cv-pages img + img { display: none; }
   h1 { font-size: 1.85em; margin-bottom: 0.4em; }
   nav { margin-bottom: 1.6em; }
