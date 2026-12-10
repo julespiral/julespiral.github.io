@@ -107,6 +107,7 @@ ul.refs { list-style: none; padding-left: 0; }
 @media (prefers-reduced-motion: reduce) { .rat-track { display: none; } }
 nav .lang a { margin-right: 0.6em; }
 .nav-retour { display: none; }
+#moi { position: absolute; top: 0; }
 /* Coupure des mots pour que le texte justifié reste régulier */
 p, main li { hyphens: auto; -webkit-hyphens: auto; }
 /* Le nom ramène à l'accueil sans avoir l'air d'un lien */
@@ -146,11 +147,13 @@ p a, main li a, em { hyphens: manual; -webkit-hyphens: manual; }
   nav ul { column-gap: 0.9em; }
   hr { margin-top: 0; }
   /* Téléphone : pas d'en-tête ni de menu, un simple lien de retour vers l'accueil, qui sert de menu */
-  .nav-retour { display: inline-block; font-size: 1.7rem; line-height: 1; color: var(--accent); text-decoration: none; padding: 6px 12px 6px 0; margin: 0 0 0.5em -2px; }
+  .nav-retour { display: block; position: absolute; top: 14px; left: 16px; font-family: Georgia, "Times New Roman", Times, serif; font-size: calc(1.05 * 1.85rem); line-height: 1.25; color: var(--accent); text-decoration: none; z-index: 2; }
   nav ul#nav-liens, nav hr { display: none; }
+  body:not(.accueil) nav, body.accueil:has(#moi:target) nav { margin: 0 !important; padding: 0; }
   /* L'astérisque du bouton de retour suffit : pas d'astérisque devant les titres, sauf sur l'écran d'accueil */
-  h1::before { content: none; }
-  body.accueil:not(:has(#moi:target)) h1::before { content: "✱ "; }
+  /* Le ✱ cliquable se pose exactement à la place de l'astérisque du titre, qui reste invisible */
+  h1::before { color: transparent; }
+  body.accueil:not(:has(#moi:target)) h1::before { color: var(--accent); }
   nav li.lang { margin-left: 0; }
   nav .current { display: inline; position: static; }
   /* Version épurée sur téléphone */
@@ -174,7 +177,7 @@ p a, main li a, em { hyphens: manual; -webkit-hyphens: manual; }
   body.accueil:has(#moi:target) .page > .photo-du-jour { display: none; }
   body.accueil:has(#moi:target) .page > .contact { display: flex; justify-content: flex-start; margin-top: 2em; }
   body.accueil:has(#moi:target) nav ul#nav-liens { display: none; }
-  body.accueil:has(#moi:target) .nav-retour { display: inline-block; }
+  body.accueil:has(#moi:target) .nav-retour { display: block; }
   .cv-pages img + img { display: none; }
   h1 { font-size: 1.85em; margin-bottom: 0.4em; }
   nav { margin-bottom: 1.6em; }
