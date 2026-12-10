@@ -9,8 +9,8 @@ My research sits at the intersection of public opinion, activism and climate pol
 
 ## Currently
 
-- Coordinating the CAPP online panel.
-- Developing the web interface of [Agora+](https://www.poltext.org/en/agora-plus/), a database of Quebec National Assembly debates, and enriching the profiles of members of the Assembly.
-- Working on *Prof. Datagotchi*, the chatbot of the [Datagotchi](https://www.datagotchi.com/) project.
+- Helping coordinate the CAPP online panel.
+- Working on the web interface of [Agora+](https://www.poltext.org/en/agora-plus/), a database of Quebec National Assembly debates, and enriching the profiles of members of the Assembly.
+- Helping design *Prof. Datagotchi*, the chatbot of the [Datagotchi](https://www.datagotchi.com/) project.
 - Building automated text-analysis tools for the [Vitrine démocratique](https://vitrinedemocratique.com), a public dashboard on Quebec politics.
 - Writing a paper on *silicon sampling* (can LLMs simulate Canadian voters?), accepted for presentation at the Southern Political Science Association meeting in January 2027.
