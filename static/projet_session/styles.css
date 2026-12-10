@@ -42,7 +42,7 @@ main p a, #refs a { hyphens: manual; -webkit-hyphens: manual; }
   #title-block-header h1.title { font-size: 1.3rem !important; }
   /* L'étoile clignote trois fois à l'ouverture pour montrer qu'elle ramène à l'accueil */
   @keyframes clignote { 0%, 100% { opacity: 1; } 50% { opacity: 0.15; } }
-  @media (prefers-reduced-motion: no-preference) { .retour-accueil { display: inline-block; animation: clignote 1.8s ease-in-out 0.4s 3; } }
+  @media (prefers-reduced-motion: no-preference) { .retour-accueil { display: inline-block; animation: clignote 2.5s ease-in-out 0.4s 3; } }
   main div:has(> table) { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   main table { font-size: 14px; min-width: 580px; table-layout: auto !important; }
 }
