@@ -50,7 +50,7 @@ parts <- attention |>
 
 # Graphique
 g1 <- ggplot(parts, aes(area = part, fill = parti, label = etiquette)) +
-  geom_treemap(aes(alpha = part), colour = "white", size = 2, start = "topleft") +
+  geom_treemap(aes(alpha = part), colour = "#FAFAF8", size = 2, start = "topleft") +
   geom_treemap_text(
     family = "Times", colour = "grey10", place = "topleft", start = "topleft",
     size = 10, min.size = 3, reflow = TRUE
@@ -66,7 +66,7 @@ g1 <- ggplot(parts, aes(area = part, fill = parti, label = etiquette)) +
   )
 
 g1
-ggsave("projet_session/images/g1_part_agenda.png", g1, width = 8, height = 8, bg = "white")
+ggsave("projet_session/images/g1_part_agenda.png", g1, width = 8, height = 8, bg = "#FAFAF8")
 
 
 # Figure 2 : rang des cinq principaux enjeux de chaque parti ---------------
@@ -100,7 +100,7 @@ rangs_graphique <- rangs |>
 
 # Graphique
 g2 <- ggplot(rangs_graphique, aes(x = parti, y = enjeu)) +
-  geom_tile(aes(fill = top5), color = "white", linewidth = 1) +
+  geom_tile(aes(fill = top5), color = "#FAFAF8", linewidth = 1) +
   geom_text(aes(label = texte), family = "Times", color = "white", fontface = "bold", size = 3.5) +
   scale_fill_manual(values = c("TRUE" = "#4D4D4D", "FALSE" = "grey93")) +
   scale_x_discrete(position = "top") +
@@ -108,13 +108,14 @@ g2 <- ggplot(rangs_graphique, aes(x = parti, y = enjeu)) +
   theme_minimal(base_size = 12, base_family = "Times") +
   theme(
     legend.position = "none",
+    plot.background = element_rect(fill = "#FAFAF8", colour = NA),
     panel.grid = element_blank(),
     axis.text.x = element_text(face = "bold", size = 12, color = "grey10"),
     axis.text.y = element_text(size = 11, color = "grey10")
   )
 
 g2
-ggsave("projet_session/images/g2_top5_partis.png", g2, width = 8, height = 5.5, bg = "white")
+ggsave("projet_session/images/g2_top5_partis.png", g2, width = 8, height = 5.5, bg = "#FAFAF8")
 
 
 # Figure 3 : enjeux surreprésentés dans l'agenda de chaque parti ------------
@@ -155,6 +156,7 @@ g3 <- ggplot(top3_ecarts, aes(x = ecart, y = enjeu_parti, fill = parti)) +
   theme_minimal(base_size = 12, base_family = "Times") +
   theme(
     legend.position = "none",
+    plot.background = element_rect(fill = "#FAFAF8", colour = NA),
     panel.grid.minor = element_blank(),
     panel.grid.major.y = element_blank(),
     strip.text.y.left = element_text(face = "bold", size = 12, angle = 0),
@@ -165,4 +167,4 @@ g3 <- ggplot(top3_ecarts, aes(x = ecart, y = enjeu_parti, fill = parti)) +
   )
 
 g3
-ggsave("projet_session/images/g3_ecarts_partis.png", g3, width = 8, height = 5.5, bg = "white")
+ggsave("projet_session/images/g3_ecarts_partis.png", g3, width = 8, height = 5.5, bg = "#FAFAF8")
