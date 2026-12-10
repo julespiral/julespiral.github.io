@@ -9,4 +9,4 @@ Two projects completed for the course POL-6078 Outils numériques en sciences so
 
 <a href="/projet_session/projet.html" target="_blank" rel="noopener">Comment être bien représenté si tous les partis parlent de la même chose?</a>, projet de session réalisé pour le cours POL-6078 Outils numériques en sciences sociales (Université Laval, automne 2026).
 
-<a href="/projet_session/projet.html" target="_blank" rel="noopener"><img src="/projet_session/projet.png" alt="Aperçu du projet de session" style="max-width:100%; border: 2px solid var(--accent); border-radius: 0; box-sizing: border-box; display: block;"></a>
+<a href="/projet_session/projet.html" target="_blank" rel="noopener"><img src="/projet_session/projet.png?v=2" alt="Aperçu du projet de session" style="max-width:100%; border: 2px solid var(--accent); border-radius: 0; box-sizing: border-box; display: block;"></a>

@@ -1,9 +1,20 @@
 {{- $name := .Get "pdf" -}}
 {{- $alt := .Get "alt" -}}
 <div class="cv-pages">
-{{- range (readDir "static/cv/pages") }}
-  {{- if hasPrefix .Name (printf "%s-" $name) }}
-  <img src="/cv/pages/{{ .Name }}" alt="{{ $alt }}" loading="lazy">
+{{- range $i, $f := (readDir "static/cv/pages") }}
+  {{- if hasPrefix $f.Name (printf "%s-" $name) }}
+  <img src="/cv/pages/{{ $f.Name }}" alt="{{ $alt }}" width="1400" height="1812"{{ if not (hasSuffix $f.Name "-1.png") }} loading="lazy"{{ end }}>
   {{- end }}
 {{- end }}
 </div>
+<script>
+  /* La page CV s'ouvre toujours sur la première page du CV */
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  (function () {
+    var cadre = document.querySelector('.cv-pages');
+    var haut = function () { cadre.scrollTop = 0; };
+    haut();
+    window.addEventListener('load', haut);
+    window.addEventListener('pageshow', haut);
+  })();
+</script>
