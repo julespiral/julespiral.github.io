@@ -9,6 +9,8 @@ Mes recherches se situent à la rencontre de l'opinion publique, de l'activisme 
 
 ## En ce moment
 
-- Je coordonne le panel de répondants du CAPP et je conçois des sondages pour le projet [Datagotchi](https://www.datagotchi.com/).
+- Je coordonne le panel de répondants du CAPP.
+- Je développe l'interface web d'[Agora+](https://www.poltext.org/fr/agora-plus/), la base de données des débats de l'Assemblée nationale du Québec, et j'enrichis les fiches des députés.
+- Je travaille sur *Prof. Datagotchi vous répond*, le robot conversationnel du projet [Datagotchi](https://www.datagotchi.com/).
 - Je développe des outils d'analyse textuelle automatisée pour la [Vitrine démocratique](https://vitrinedemocratique.com), un tableau de bord public sur la politique québécoise.
 - Je rédige un article sur le *silicon sampling* (les grands modèles de langage peuvent-ils simuler l'électorat canadien ?), accepté au congrès de la Southern Political Science Association de janvier 2027.
