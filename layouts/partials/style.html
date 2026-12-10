@@ -155,6 +155,10 @@ p a, main li a, em { hyphens: manual; -webkit-hyphens: manual; }
   nav.ouvert ul#nav-liens { display: flex; }
   nav li.lang { margin-left: 0; }
   nav .current { display: inline; position: static; }
+  /* Version épurée sur téléphone */
+  body.accueil .nav-nom { visibility: hidden; }
+  .photo-du-jour, body.accueil .photo-link { display: none; }
+  .cv-pages img + img { display: none; }
   h1 { font-size: 1.85em; margin-bottom: 0.4em; }
   nav { margin-bottom: 1.6em; }
   .rat-track { display: none; }
