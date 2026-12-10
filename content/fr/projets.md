@@ -7,4 +7,4 @@ description: Projets de Jules Piral.
 
 <a href="/projet_session/projet.html" target="_blank" rel="noopener">Comment être bien représenté si tous les partis parlent de la même chose?</a>, projet de session réalisé pour le cours POL-6078 Outils numériques en sciences sociales (Université Laval, automne 2026).
 
-<a href="/projet_session/projet.html" target="_blank" rel="noopener"><img src="/projet_session/projet.png" alt="Aperçu du projet de session" style="max-width:100%;"></a>
+<a href="/projet_session/projet.html" target="_blank" rel="noopener"><img src="/projet_session/projet.png" alt="Aperçu du projet de session" style="max-width:100%; border: 3px solid var(--accent); display: block;"></a>
