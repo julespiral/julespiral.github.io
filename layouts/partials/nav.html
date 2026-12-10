@@ -1,5 +1,5 @@
 <nav class="limiter" id="nav">
-    <a class="nav-retour" href="{{ "/" | relLangURL }}">← {{ if eq .Site.Language.Lang "fr" }}Accueil{{ else }}Home{{ end }}</a>
+    <a class="nav-retour" href="{{ "/" | relLangURL }}" aria-label="{{ if eq .Site.Language.Lang "fr" }}Accueil{{ else }}Home{{ end }}" title="{{ if eq .Site.Language.Lang "fr" }}Accueil{{ else }}Home{{ end }}">✱</a>
     <ul id="nav-liens" style="list-style:none;padding:0;margin:0;">
         {{ $current := . }}
         {{ range .Site.Menus.main }}
