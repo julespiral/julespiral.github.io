@@ -156,8 +156,17 @@ p a, main li a, em { hyphens: manual; -webkit-hyphens: manual; }
   nav li.lang { margin-left: 0; }
   nav .current { display: inline; position: static; }
   /* Version épurée sur téléphone */
-  body.accueil .nav-nom { visibility: hidden; }
-  .photo-du-jour, body.accueil .photo-link { display: none; }
+  .photo-du-jour { display: none; }
+  /* Accueil sur téléphone : un écran d'entrée, le nom puis les sections centrés */
+  body.accueil { display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 100vh; min-height: 100svh; box-sizing: border-box; text-align: center; }
+  body.accueil main, body.accueil .page { display: contents; }
+  body.accueil .page > * { display: none; }
+  body.accueil .page > h1 { display: block; order: 0; margin: 0 0 0.8em 0; }
+  body.accueil .photo-link { display: none; }
+  body.accueil nav { order: 1; width: auto; padding: 0; margin: 0; }
+  body.accueil .nav-barre, body.accueil nav hr, body.accueil nav li.actif { display: none; }
+  body.accueil nav ul#nav-liens { display: flex; align-items: center; row-gap: 0.9em; padding: 0 !important; font-size: 1.15rem; }
+  body.accueil .page > .contact { display: flex; order: 2; position: static; margin-top: 2.2em; justify-content: center; }
   .cv-pages img + img { display: none; }
   h1 { font-size: 1.85em; margin-bottom: 0.4em; }
   nav { margin-bottom: 1.6em; }
