@@ -12,6 +12,10 @@ csl: apa.csl
 link-citations: true
 format:
   html:
+    toc: true
+    toc-depth: 3
+    toc-title: "Table des matières"
+    toc-location: left
     embed-resources: true
     css: styles.css
     grid:
