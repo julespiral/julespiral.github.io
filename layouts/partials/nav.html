@@ -1,10 +1,5 @@
 <nav class="limiter" id="nav">
-    <div class="nav-barre">
-        <a class="nav-nom" href="{{ "/" | relLangURL }}">Jules Piral</a>
-        <button class="nav-bouton" type="button" aria-expanded="false" aria-controls="nav-liens" aria-label="{{ if eq .Site.Language.Lang "fr" }}Menu{{ else }}Menu{{ end }}">
-            <span></span><span></span><span></span>
-        </button>
-    </div>
+    <a class="nav-retour" href="{{ "/" | relLangURL }}">← {{ if eq .Site.Language.Lang "fr" }}Accueil{{ else }}Home{{ end }}</a>
     <ul id="nav-liens" style="list-style:none;padding:0;margin:0;">
         {{ $current := . }}
         {{ range .Site.Menus.main }}
@@ -14,13 +9,3 @@
     </ul>
     <hr>
 </nav>
-<script>
-  (function () {
-    var nav = document.getElementById('nav');
-    var bouton = nav.querySelector('.nav-bouton');
-    bouton.addEventListener('click', function () {
-      var ouvert = nav.classList.toggle('ouvert');
-      bouton.setAttribute('aria-expanded', ouvert ? 'true' : 'false');
-    });
-  })();
-</script>

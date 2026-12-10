@@ -105,7 +105,7 @@ ul.refs { list-style: none; padding-left: 0; }
 @keyframes rat-renifle { from { transform: rotate(-5deg); } to { transform: rotate(5deg); } }
 @media (prefers-reduced-motion: reduce) { .rat-track { display: none; } }
 nav .lang a { margin-right: 0.6em; }
-.nav-barre { display: none; }
+.nav-retour { display: none; }
 /* Coupure des mots pour que le texte justifié reste régulier */
 p, main li { hyphens: auto; -webkit-hyphens: auto; }
 /* Jamais de coupure dans les noms et les liens */
@@ -143,16 +143,9 @@ p a, main li a, em { hyphens: manual; -webkit-hyphens: manual; }
   nav ul { column-gap: 0.9em; }
   hr { margin-top: 0; }
   p, main li { text-align: justify; }
-  /* Menu sandwich : le nom à gauche, le bouton à droite, les liens sous la barre une fois ouverts */
-  .nav-barre { display: flex; justify-content: space-between; align-items: center; }
-  .nav-nom { font-family: Georgia, "Times New Roman", Times, serif; font-size: 1.15rem; text-decoration: none; }
-  .nav-bouton { background: none; border: 0; padding: 8px 0 8px 12px; cursor: pointer; display: flex; flex-direction: column; gap: 5px; }
-  .nav-bouton span { display: block; width: 24px; height: 2px; background: var(--accent); transition: transform 0.2s, opacity 0.2s; }
-  nav.ouvert .nav-bouton span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-  nav.ouvert .nav-bouton span:nth-child(2) { opacity: 0; }
-  nav.ouvert .nav-bouton span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-  nav ul#nav-liens { display: none; flex-direction: column; row-gap: 0.55em; padding: 0.8em 0 0.2em 0 !important; }
-  nav.ouvert ul#nav-liens { display: flex; }
+  /* Téléphone : pas d'en-tête ni de menu, un simple lien de retour vers l'accueil, qui sert de menu */
+  .nav-retour { display: inline-block; font-size: 0.95rem; color: var(--accent); text-decoration: none; margin-bottom: 0.4em; }
+  nav ul#nav-liens, nav hr { display: none; }
   nav li.lang { margin-left: 0; }
   nav .current { display: inline; position: static; }
   /* Version épurée sur téléphone */
@@ -164,8 +157,8 @@ p a, main li a, em { hyphens: manual; -webkit-hyphens: manual; }
   body.accueil .page > h1 { display: block; order: 0; margin: 0 0 0.8em 0; }
   body.accueil .photo-link { display: none; }
   body.accueil nav { order: 1; width: auto; padding: 0; margin: 0; }
-  body.accueil .nav-barre, body.accueil nav hr, body.accueil nav li.actif { display: none; }
-  body.accueil nav ul#nav-liens { display: flex; align-items: center; row-gap: 0.9em; padding: 0 !important; font-size: 1.15rem; }
+  body.accueil .nav-retour, body.accueil nav hr, body.accueil nav li.actif { display: none; }
+  body.accueil nav ul#nav-liens { display: flex; flex-direction: column; align-items: center; row-gap: 0.9em; padding: 0 !important; font-size: 1.15rem; }
   body.accueil .page > .contact { display: flex; order: 2; position: static; margin-top: 2.2em; justify-content: center; }
   .cv-pages img + img { display: none; }
   h1 { font-size: 1.85em; margin-bottom: 0.4em; }
