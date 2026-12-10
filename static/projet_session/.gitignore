@@ -1,0 +1,4 @@
+# Données au niveau de la phrase : trop volumineuses, non publiées.
+# Les tables agrégées de data/ suffisent pour refaire le tableau et les figures.
+data/phrases_43.csv
+data/mentions.csv

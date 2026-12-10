@@ -1,0 +1,296 @@
+---
+title: "Comment être bien représenté si tous les partis parlent de la même chose?"
+subtitle: "Les enjeux discutés à l'Assemblée nationale de 2022 à 2026"
+author: "Jules Piral"
+date: 2026-12-11
+date-format: "D MMMM YYYY"
+lang: fr
+language:
+  title-block-author-single: "Auteur"
+bibliography: references.bib
+csl: apa.csl
+link-citations: true
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    toc-title: "Table des matières"
+    toc-location: left
+    embed-resources: true
+    css: styles.css
+    grid:
+      sidebar-width: 240px
+      body-width: 880px
+      margin-width: 120px
+execute:
+  echo: false
+  message: false
+  warning: false
+---
+
+```{r}
+#| include: false
+library(tidyverse)
+library(tinytable)
+```
+
+![Les député·es de la 43e législature (2022-2026)](images/43e_legislature_recadree.jpg){.photo fig-alt="Photo de groupe des député·es de la 43e législature dans le Salon rouge"}
+
+## 1. Question de recherche et hypothèse
+
+### Question
+
+De quels enjeux chaque parti a-t-il parlé à l'Assemblée nationale pendant la 43e législature?
+
+Cette question s'inscrit dans un questionnement plus large, qui dépasse ce travail et les données.
+Les enjeux des citoyens sont-ils bien représentés à l'Assemblée nationale?
+Les grandes mobilisations de la société civile, comme la grève étudiante de 2012, les marches pour le climat ou la grève du Front commun en 2023, rappellent que les citoyens portent aussi leurs propres revendications, soit des enjeux qui ne sont pas toujours au centre de l'attention des partis.
+
+::: {.photos layout-ncol="3"}
+![Grève étudiante de 2012](images/printemps_erable.webp){fig-alt="Foule de manifestants étudiants portant des pancartes rouges"}
+
+![Marche pour le climat de 2019](images/marche_climat.avif){fig-alt="Foule de manifestants pour le climat avec des pancartes"}
+
+![Grève du Front commun de 2023](images/front_commun.jpg){fig-alt="Manifestants du Front commun avec des drapeaux verts"}
+:::
+
+### Revue de littérature
+
+La démocratie représentative repose sur la confiance des citoyens envers leurs élus, qui doivent défendre leurs intérêts.
+Il est donc attendu qu'à l'Assemblée nationale, les élus mettent de l'avant les enjeux qui sont chers à leurs électeurs.
+Or, d'une région à l'autre du Québec, les électeurs tiennent souvent aux mêmes enjeux, comme la santé, l'économie et l'éducation.
+Ce qui distingue les partis, ce sont plutôt les solutions qu'ils proposent pour les régler.
+De plus, la joute parlementaire oblige les députés à répondre aux questions des autres et à respecter la ligne de leur parti.
+Il est donc difficile de mettre à l'agenda un enjeu qui n'intéresse aucun autre député, et si chacun ne parlait que de ses propres enjeux, les débats deviendraient un dialogue de sourds.
+Une tension apparaît alors entre deux possibilités.
+Les députés parlent-ils des enjeux qui leur sont propres, ou tous les partis parlent-ils de la même chose?
+
+La littérature est divisée sur cette question.
+Une première perspective soutient que les partis se distinguent par leurs enjeux.
+Selon la théorie de la saillance, les partis ne s'affrontent pas directement sur les mêmes questions.
+Ils se définissent plutôt en mettant certains enjeux de l'avant plus que d'autres [@budge2015].
+La théorie de la propriété des enjeux permet de comprendre pourquoi un parti parle plus ou moins d'un enjeu.
+En effet, chaque parti aurait intérêt à parler des enjeux sur lesquels il est jugé plus compétent et à éviter ceux de ses adversaires [@petrocik1996].
+Si cette perspective est juste, les agendas des partis devraient donc être distincts.
+
+La seconde perspective soutient au contraire que les partis convergent vers les mêmes enjeux.
+Dans les campagnes américaines, la similarité des enjeux abordés par les deux camps est la norme plutôt que l'exception [@sigelman2004; @kaplan2006].
+En Europe de l'Ouest, la compétition partisane porte de plus en plus sur le contenu d'un agenda commun [@greenpedersen2007], et au parlement danois, cet « agenda du système de partis » s'impose à tous.
+Le gouvernement doit répondre aux enjeux qui y sont soulevés, et l'opposition, plus libre de ses choix, doit tout de même s'y ajuster [@greenpedersen2010; @greenpedersen2015].
+En effet, les questions parlementaires portent surtout sur les enjeux que le gouvernement a mis de l'avant [@vliegenthart2011].
+De plus, même lorsque les partis insistent davantage sur leurs propres enjeux, ils n'évitent pas ceux de leurs adversaires [@dolezal2014], parlant à la fois de leurs propres enjeux et de ceux qui dominent le débat [@wagner2014].
+
+Ce travail s'inscrit dans la seconde perspective.
+En Chambre, les partis ne choisissent pas librement leurs sujets, puisque la période de questions, les projets de loi et l'actualité les forcent à se répondre.
+Quelques enjeux phares devraient donc occuper l'essentiel des débats, au détriment des autres.
+
+### Hypothèse
+
+**H1.** Les enjeux dont les partis parlent le plus à l'Assemblée nationale sont les mêmes d'un parti à l'autre.
+
+### Recherche de littérature avec OpenAlex
+
+La recherche de littérature a été faite avec OpenAlex, une base bibliographique ouverte qui donne, pour chaque document, son nombre de citations.
+Contrairement à Google Scholar, OpenAlex offre une API gratuite et documentée.
+La recherche peut donc être écrite dans un script, puis relancée et vérifiée par n'importe qui.
+
+Un script interroge donc l'API d'OpenAlex depuis R pour neuf mots-clés, soit *issue ownership*, *issue competition*, *issue convergence*, *party system agenda*, *saliency theory*, *issue salience party competition*, *agenda setting parliament*, *parliamentary questions agenda* et *comparative agendas project*.
+Chaque requête cherche l'expression exacte dans le titre et le résumé des textes, se limite aux textes classés en science politique et trie les résultats selon le nombre de citations.
+Les 25 textes les plus cités ont été conservés pour chaque mot-clé.
+Les doublons ont ensuite été retirés à partir du DOI puisque les mêmes textes pouvaient sortir pour plusieurs mots-clés, ce qui a laissé un total de 140 textes.
+
+Cette liste, triée du plus cité au moins cité, a servi de point de départ à la sélection.
+Parmi les textes les plus cités, les textes portant sur la question de recherche ont été retenus, soit onze textes.
+Le script a ensuite récupéré la référence bibliographique officielle de chacun, en interrogeant doi.org à partir de son DOI, pour consigner les informations dans un fichier BibTeX.
+
+## 2. Collecte des données
+
+### Agora+ et l'infrastructure Ellipse
+
+Les données proviennent d'Agora+, une base de données du Centre d'analyse des politiques publiques (CAPP) de l'Université Laval, construite à partir des transcriptions officielles des débats de l'Assemblée nationale du Québec.
+L'Assemblée nationale publie la transcription de chaque séance au Salon bleu dans le *Journal des débats*, et Agora+ collecte ces transcriptions, retire les interventions en double, découpe les textes en phrases et attribue chaque phrase à la personne qui parle.
+En effet, chaque personne est reliée à un identifiant stable provenant de la liste des députés de l'Assemblée nationale, ce qui permet de la suivre même quand son nom est transcrit différemment d'une intervention à l'autre.
+Chaque phrase est aussi associée au parti de cette personne le jour de la séance.
+
+Les enjeux sont ensuite annotés automatiquement.
+L'annotation repose sur les 21 enjeux du *Comparative Agendas Project* (CAP), un livre de codes (*codebook*) utilisé et validé à l'international, qui vise à mesurer l'attention portée aux politiques publiques [@bevan2019].
+Chaque enjeu a son propre modèle d'apprentissage automatique, pour un total de 21 modèles.
+Chaque modèle lit toutes les phrases et indique si son enjeu y est présent, de sorte qu'une phrase peut être associée à un enjeu, à plusieurs enjeux ou à aucun.
+Ces modèles tournent sur un serveur local et leurs annotations ont été validées par des humains.
+
+Cependant, Agora+ n'est pas une base de données publique.
+Les transcriptions d'origine sont accessibles à tous, mais le corpus traité, c'est-à-dire les phrases découpées, attribuées aux députés et annotées, n'est pas accessible en ligne directement.
+La base de données est hébergée sur Ellipse, l'infrastructure de données du CAPP, qui repose sur les serveurs infonuagiques d'Amazon (AWS), et son accès se fait sur demande à travers un formulaire d'accès aux données.
+
+Une fois l'accès obtenu, les données peuvent être interrogées depuis R avec le package `tube`.
+Un script permet alors de se connecter à Ellipse, d'interroger la table des phrases, de garder la 43e législature et les colonnes utiles, puis de télécharger le résultat.
+La requête est exécutée à distance, de sorte que seules les lignes retenues sont téléchargées (et non l'entièreté de la base de données à chaque fois).
+
+### Nettoyage
+
+Afin d'arriver à des données utilisables pour l'analyse, plusieurs étapes ont dû être suivies.
+Le script part de 594 237 phrases prononcées en Chambre lors de 287 jours de séance, du 29 novembre 2022 au 12 juin 2026.
+Les 93 007 phrases de la présidence sont d'abord retirées, puisqu'elles ne sont pas partisanes.
+Les 8 231 phrases des députés indépendants et du PCQ sont aussi retirées, puisqu'elles sont trop peu nombreuses pour être comparées.
+Un député qui a quitté son parti compte pour celui-ci jusqu'à son départ.
+Parmi les 492 999 phrases restantes, 219 091 sont associées à au moins un enjeu (44,4 %), et ce sont elles qui sont analysées.
+Une phrase associée à deux enjeux compte pour deux mentions d'enjeux, ce qui donne 299 327 mentions au total.
+Le tableau 1 présente ces données par parti.
+
+::: legende
+**Tableau 1.** Interventions, phrases et mentions d'enjeux par parti, 43e législature de l'Assemblée nationale (2022-2026)
+:::
+
+```{r}
+tableau <- read.csv("data/tableau_descriptifs.csv") |>
+  mutate(
+    across(c(deputes, interventions, phrases, mentions),
+           ~ format(.x, big.mark = " ", trim = TRUE)),
+    part_mentions = formatC(part_mentions, format = "f", digits = 1, decimal.mark = ",")
+  ) |>
+  select(parti, deputes, interventions, phrases, mentions, part_mentions)
+
+names(tableau) <- c("Parti", "Députés", "Interventions", "Phrases",
+                    "Nombre", "Répartition (%)")
+
+tt(tableau, width = 1) |>
+  group_tt(j = list("Prises de parole" = 2:4, "Mentions d'enjeux" = 5:6)) |>
+  style_tt(j = 2:6, align = "r") |>
+  style_tt(i = -1, align = "c") |>
+  style_tt(i = 5, line = "t", line_width = 0.05)
+```
+
+La CAQ produit 40,5 % des mentions d'enjeux, le PLQ 32,1 %, QS 21,1 % et le PQ 6,3 %.
+L'analyse compare donc la part de l'agenda de chaque parti plutôt que des nombres bruts, puisque sinon, le poids de chaque parti serait biaisé par sa taille.
+
+## 3. Analyse et visualisation
+
+### R et Quarto
+
+L'analyse est faite en R à l'aide de quatre scripts, exécutés dans l'ordre.
+Le premier interroge OpenAlex, le deuxième télécharge les phrases d'Agora+, le troisième nettoie les données et compte les mentions de chaque enjeu par parti, et le quatrième produit le tableau 1 et les figures.
+Les données sont manipulées avec `tidyverse`, et les tableaux sont mis en forme avec `tinytable`.
+Les figures sont faites avec `ggplot2`, auquel s'ajoute le package `treemapify` pour la figure 1, une carte proportionnelle (*treemap*) où la surface de chaque rectangle est proportionnelle à la part de l'enjeu.
+Le document est écrit avec Quarto, qui réunit le texte, le code et les figures dans un même fichier et produit la page HTML.
+
+### Mesures
+
+Trois mesures sont utilisées pour comparer les enjeux dont parlent les partis.
+
+La première mesure est la part de l'agenda, c'est-à-dire la place qu'occupe un enjeu dans l'ensemble des mentions d'enjeux d'un parti.
+Elle correspond au nombre de fois où un enjeu est mentionné par les députés d'un parti, divisé par le total des mentions d'enjeux de ce parti.
+Par exemple, les députés de la CAQ ont mentionné l'enjeu de la macroéconomie 19 560 fois sur un total de 121 352 mentions d'enjeux, ce qui représente 16,1 % de l'agenda de la CAQ.
+Les parts des 21 enjeux d'un parti totalisent donc toujours 100 %.
+Cette mesure permet ainsi de comparer un grand parti comme la CAQ et un petit parti comme le PQ, puisqu'elle ne dépend pas du temps de parole de chacun.
+La figure 1 présente la part de l'agenda de chacun des 21 enjeux pour chaque parti.
+
+La deuxième mesure identifie les cinq principaux enjeux de chaque parti.
+Pour chaque parti, les 21 enjeux sont classés de celui qui occupe la plus grande part de l'agenda à celui qui en occupe la plus petite, et les cinq premiers sont retenus.
+Le choix de cinq enjeux permet de couvrir environ la moitié de ce dont chaque parti parle, puisque ces cinq enjeux réunissent de 47 % à 50 % de ses mentions d'enjeux selon le parti.
+La figure 2 compare ensuite ces top cinq pour voir si les mêmes enjeux reviennent d'un parti à l'autre.
+
+La troisième mesure est l'écart avec les autres partis.
+Elle sert à repérer les enjeux dont un parti parle davantage que ses adversaires.
+Pour chaque enjeu, la part de l'agenda du parti est comparée à la part de l'agenda des trois autres partis réunis.
+L'écart est la différence entre ces deux parts, exprimée en points de pourcentage.
+Par exemple, la gouvernance occupe 11,6 % de l'agenda du PQ, contre 5,8 % de celui des trois autres partis réunis, soit un écart de 5,8 points.
+La figure 3 présente, pour chaque parti, les trois enjeux qui ont l'écart positif le plus élevé.
+Cela ne signifie pas nécessairement que l'enjeu soit très important pour le parti, mais plutôt qu'il en parle davantage que les autres partis.
+
+### Résultats
+
+::: legende
+**Figure 1.** La part de chaque enjeu dans l'agenda des partis, 43e législature (2022-2026)
+:::
+
+```{r}
+#| out-width: 100%
+knitr::include_graphics("images/g1_part_agenda.png")
+```
+
+La figure 1 montre que les quatre partis répartissent leur attention de façon semblable.
+Aucun parti ne concentre son discours sur un seul enjeu, puisque l'enjeu le plus important de chaque parti occupe entre 12,5 % et 16,1 % de son agenda.
+À l'autre extrémité, la défense occupe moins de 0,5 % de l'agenda de chacun.
+L'équilibre entre les enjeux est donc à peu près le même d'un parti à l'autre.
+Les enjeux ne se classent pas exactement dans le même ordre, mais les plus discutés et les moins discutés se ressemblent.
+La macroéconomie et la santé occupent le haut de l'agenda des quatre partis, alors que l'agriculture, le commerce extérieur et la défense figurent parmi les cinq enjeux les moins discutés de chacun.
+
+::: legende
+**Figure 2.** Les cinq enjeux dont chaque parti parle le plus, 43e législature (2022-2026)
+:::
+
+```{r}
+#| out-width: 100%
+knitr::include_graphics("images/g2_top5_partis.png")
+```
+
+La figure 2 précise ce constat en se concentrant sur les enjeux les plus saillants.
+Les cinq principaux enjeux de chaque parti représentent de 47 % à 50 % de ses mentions d'enjeux, ce qui fait en sorte qu'environ la moitié de ce dont chaque parti parle en Chambre porte sur seulement cinq des 21 enjeux.
+Ce résultat va dans le sens de l'hypothèse, sachant que ces cinq enjeux sont en grande partie les mêmes d'un parti à l'autre.
+Chaque parti partage au moins trois de ses cinq principaux enjeux avec tous les autres, alors les partis se distinguent sur les deux places restantes.
+Réunies, les listes des cinq principaux enjeux des quatre partis ne contiennent que huit enjeux différents sur 21, faisant en sorte que les treize autres enjeux ne figurent dans la liste d'aucun parti.
+
+::: legende
+**Figure 3.** Les enjeux dont chaque parti parle davantage que les autres partis, 43e législature (2022-2026)
+:::
+
+```{r}
+#| out-width: 100%
+knitr::include_graphics("images/g3_ecarts_partis.png")
+```
+
+La figure 3 nuance les résultats précédents.
+Chaque parti se démarque sur certains enjeux, et parfois nettement, comme le PQ sur la gouvernance (+5,8 points) ou QS sur le logement (+4,3 points).
+Se démarquer sur un enjeu ne signifie pas pour autant en parler beaucoup.
+Parmi les douze enjeux distinctifs présentés, cinq ne font pas partie des cinq principaux enjeux du parti.
+Par exemple, la culture et le nationalisme ne représentent que 4,2 % de l'agenda de la CAQ, et l'immigration, 4,2 % de celui du PQ.
+Les sept autres enjeux distinctifs figurent parmi les cinq principaux enjeux du parti, qui se démarque alors en accordant plus de poids à un enjeu dont tous parlent, comme le PLQ avec la santé ou la CAQ avec la macroéconomie.
+Les partis ont donc leurs particularités, mais l'essentiel de leurs interventions porte sensiblement sur les mêmes enjeux.
+Ces résultats appuient donc l'hypothèse H1, tout en la nuançant.
+
+## 4. Discussion
+
+Deux principes ont guidé le choix des outils utilisés pour le projet, soit la science ouverte et la compatibilité avec l'intelligence artificielle agentique.
+Chaque étape de ce travail, de la recherche de littérature aux figures, repose sur des fichiers texte et des scripts qui peuvent être relus et relancés par n'importe qui.
+Ces mêmes fichiers peuvent aussi être lus, exécutés et vérifiés par une intelligence artificielle agentique, c'est-à-dire un modèle de langage capable d'écrire du code, de le lancer et d'examiner le résultat.
+C'est ce qui explique, par exemple, le choix d'OpenAlex plutôt que de Google Scholar.
+OpenAlex offre une API ouverte qu'un script peut interroger, alors que Google Scholar s'utilise surtout par une interface web et n'autorise pas l'extraction automatisée.
+Pour la même raison, le document est écrit en Markdown plutôt qu'avec un logiciel de traitement de texte propriétaire.
+Un outil compatible avec l'IA agentique est donc, la plupart du temps, un outil transparent et réplicable.
+
+Ce travail a été réalisé avec l'aide de Claude Code, un outil d'IA agentique, utilisé dans un terminal dans Positron.
+Ce choix permettait de garder ouverts, dans la même fenêtre, l'agent, les scripts R et le fichier Quarto.
+Il était ainsi possible de modifier le code manuellement, de le lancer et de lire chaque ligne pour valider qu'elle faisait ce qui était prévu.
+Les directives données à l'agent et la validation du code ont été particulièrement importantes dans la section du nettoyage des données, puisque chaque filtre, comme le retrait des phrases de la présidence ou des députés indépendants, a un impact direct sur les résultats.
+L'agent a écrit la majorité des scripts, interrogé OpenAlex, proposé des formes de figures et rédigé des premières versions de certains passages.
+Les décisions humaines sont toutefois restées au centre du projet, dans un dialogue constant avec l'agent.
+Chaque proposition de l'agent a été relue, puis acceptée, corrigée ou rejetée, puisqu'un agent d'IA peut se tromper, ou du moins, faire des choix qui ne sont pas pertinents.
+Des outils transparents rendent justement cette vérification possible, puisque chaque chiffre du document peut être retracé grâce, par exemple, au script qui l'a produit.
+
+Le tableau 2 résume comment les outils utilisés répondent aux critères de sélection vus en classe.
+
+::: legende
+**Tableau 2.** Les outils utilisés selon les critères de sélection vus en classe
+:::
+
+```{r}
+criteres <- tribble(
+  ~Critère, ~OpenAlex, ~`Agora+ et tube`, ~`R et Quarto`,
+  "Accessibilité", "Gratuit, sans compte ni clé d'accès", "Accès sur demande au CAPP", "Logiciels libres et gratuits",
+  "Communauté", "Adopté par des universités et des bibliothèques", "Petite, soutenue par l'équipe du CAPP", "Très large, avec des milliers de packages et des forums d'entraide",
+  "Popularité dans le domaine", "Moins connu que Google Scholar, mais en croissance", "Repose sur le CAP, une référence internationale pour l'étude des agendas", "Très utilisé en science politique quantitative",
+  "Compatibilité", "API interrogeable depuis R, DOI menant au BibTeX", "Données interrogées directement depuis R", "HTML, PDF et Word à partir d'un même fichier",
+  "Transparence et réplicabilité", "Recherche scriptée, relançable par n'importe qui", "Limitées par l'accès réservé", "Code, données agrégées et texte réunis et relançables",
+  "Adaptabilité et flexibilité", "Filtres par champ, discipline et date", "Toutes les législatures, au niveau de la phrase", "Analyses et figures entièrement personnalisables"
+)
+
+tt(criteres, width = c(1.1, 1, 1, 1)) |>
+  style_tt(i = 0:6, j = 1, line = "r", line_color = "black", line_width = 0.05) |>
+  style_tt(i = 0, align = "l") |>
+  style_tt(i = 1:5, line = "b", line_color = "#d9d9d9", line_width = 0.05)
+```
+
+## Références
+
+::: {#refs}
+:::

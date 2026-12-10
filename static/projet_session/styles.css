@@ -1,0 +1,25 @@
+body, h1, h2, h3, h4, .title, .subtitle, #TOC, .quarto-title-meta {
+  font-family: "Times New Roman", Times, serif;
+}
+body { font-size: 18px; line-height: 1.5; }
+main p, main li { text-align: justify; }
+#TOC li, #TOC a { text-align: left; }
+
+table th { white-space: nowrap; }
+
+.legende { margin-top: 25px; margin-bottom: 5px; }
+.legende p { text-align: left; margin-bottom: 0; }
+.note p { font-size: 15px; margin-top: 5px; }
+
+/* Photos et leurs descriptions */
+figure figcaption, .figure-caption { font-size: 14px; line-height: 1.35; text-align: left; color: #444; }
+.photos { margin: 20px 0 25px 0; }
+.photos img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.photo img { width: 100%; }
+
+/* Titre sur une ligne */
+#title-block-header h1.title { font-size: 1.5rem !important; }
+
+/* Références justifiées */
+#refs .csl-entry { text-align: justify; }
+#refs .csl-entry a { word-break: break-all; }
