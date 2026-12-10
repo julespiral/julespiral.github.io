@@ -1,13 +1,13 @@
 {
-  "theme": "nasa",
-  "titre": "Earth Observations taken by the Expedition 35 Crew",
-  "auteur": "Chris Hadfield",
-  "date": "2013-03-23",
-  "licence": "Domaine public",
-  "image": "https://images-assets.nasa.gov/image/iss035e008261/iss035e008261~medium.jpg",
-  "lien": "https://images.nasa.gov/details/iss035e008261",
-  "source": "NASA Image and Video Library",
-  "largeur": 0,
-  "hauteur": 0,
-  "jour": "2026-12-08"
+  "theme": "art",
+  "titre": "Travelers with Two Mules",
+  "auteur": "Jan Miel",
+  "date": "n.d.",
+  "licence": "CC0",
+  "image": "https://www.artic.edu/iiif/2/07676436-0b2a-3ae8-b74a-1520b5647393/full/843,/0/default.jpg",
+  "lien": "https://www.artic.edu/artworks/42797",
+  "source": "Art Institute of Chicago",
+  "largeur": 980,
+  "hauteur": 768,
+  "jour": "2026-12-09"
 }
