@@ -40,6 +40,9 @@ main p a, #refs a { hyphens: manual; -webkit-hyphens: manual; }
   /* Titres des figures et des tableaux, et légendes des photos, justifiés eux aussi */
   .legende p, figure figcaption, .figure-caption { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
   #title-block-header h1.title { font-size: 1.3rem !important; }
+  /* L'étoile clignote trois fois à l'ouverture pour montrer qu'elle ramène à l'accueil */
+  @keyframes clignote { 0%, 100% { opacity: 1; } 50% { opacity: 0.15; } }
+  @media (prefers-reduced-motion: no-preference) { .retour-accueil { display: inline-block; animation: clignote 0.9s ease-in-out 0.4s 3; } }
   main div:has(> table) { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   main table { font-size: 14px; min-width: 580px; table-layout: auto !important; }
 }
