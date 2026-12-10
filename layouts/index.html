@@ -4,7 +4,7 @@
     {{ partial "rat.html" . }}
   <main>
       <div class="page">
-      <h1 class="home-title">Jules Piral<span class="photo-link">(<a href="/img/profile.jpg">{{ if eq .Site.Language.Lang "fr" }}voici à quoi je ressemble{{ else }}here is what I look like{{ end }}</a>)</span></h1>
+      <h1 class="home-title"><a class="lien-accueil" href="{{ "/" | relLangURL }}">Jules Piral</a><span class="photo-link">(<a href="/img/profile.jpg">{{ if eq .Site.Language.Lang "fr" }}voici à quoi je ressemble{{ else }}here is what I look like{{ end }}</a>)</span></h1>
       {{ .Content }}
       {{ partial "photo.html" . }}
       {{ partial "contact.html" . }}

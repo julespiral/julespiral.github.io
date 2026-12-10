@@ -48,7 +48,8 @@ li::marker { color: var(--accent); }
 /* L'étoile de la page courante ne doit pas élargir le menu */
 nav li { position: relative; }
 nav .current { position: absolute; margin-left: 0.3em; }
-p { text-align: justify; }
+/* Tout le texte justifié, partout */
+p, main li { text-align: justify; }
 blockquote { font-style: italic; }
 h1:first-child { margin-top: 0; }
 h1, h2, h3 {
@@ -74,9 +75,9 @@ small, .muted { color: var(--muted); }
 .inline-image img { max-width: 175px; height: 175px; object-fit: cover; margin-top: 20px; }
 .inline-image p { flex-grow: 1; margin-top: 15px; }
 /* Références en APA : retrait suspendu */
-.refs p, ul.refs li { text-align: left; padding-left: 1.5em; text-indent: -1.5em; }
+.refs p, ul.refs li { text-align: justify; padding-left: 1.5em; text-indent: -1.5em; }
 ul.refs { list-style: none; padding-left: 0; }
-.entry { margin: 1em 0 0.2em 0; text-align: left; }
+.entry { margin: 1em 0 0.2em 0; text-align: justify; }
 .entry + p, .entry + ul { margin-top: 0.1em; }
 .dates { color: var(--muted); }
 .cv-pages { width: 100%; overflow-y: auto; margin: 0.5em auto 0 auto; border: 2px solid var(--accent); box-sizing: border-box; scroll-snap-type: y mandatory; aspect-ratio: 1400 / 1812; }
@@ -108,6 +109,8 @@ nav .lang a { margin-right: 0.6em; }
 .nav-retour { display: none; }
 /* Coupure des mots pour que le texte justifié reste régulier */
 p, main li { hyphens: auto; -webkit-hyphens: auto; }
+/* Le nom ramène à l'accueil sans avoir l'air d'un lien */
+.home-title .lien-accueil { color: inherit; text-decoration: none; }
 /* Jamais de coupure dans les noms et les liens */
 p a, main li a, em { hyphens: manual; -webkit-hyphens: manual; }
 @media screen and (min-width:1100px) {
@@ -142,7 +145,6 @@ p a, main li a, em { hyphens: manual; -webkit-hyphens: manual; }
   nav { font-size: 0.92rem; }
   nav ul { column-gap: 0.9em; }
   hr { margin-top: 0; }
-  p, main li { text-align: justify; }
   /* Téléphone : pas d'en-tête ni de menu, un simple lien de retour vers l'accueil, qui sert de menu */
   .nav-retour { display: inline-block; font-size: 0.95rem; color: var(--accent); text-decoration: none; margin-bottom: 0.4em; }
   nav ul#nav-liens, nav hr { display: none; }
