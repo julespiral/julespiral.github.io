@@ -27,3 +27,15 @@ figure figcaption, .figure-caption { font-size: 14px; line-height: 1.35; text-al
 /* Même fond et même astérisque vert que julespiral.com */
 html, body { background: #FAFAF8; }
 #title-block-header h1.title::before { content: "✱ "; color: #3D481A; }
+
+/* Coupure des mots pour que le texte justifié reste régulier, sauf dans les liens */
+main p, main li { hyphens: auto; -webkit-hyphens: auto; }
+main p a, #refs a { hyphens: manual; -webkit-hyphens: manual; }
+
+/* Téléphone : texte un peu plus petit, tableaux qui défilent de côté au lieu de s'écraser */
+@media (max-width: 700px) {
+  body { font-size: 16px; }
+  #title-block-header h1.title { font-size: 1.3rem !important; }
+  main div:has(> table) { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  main table { font-size: 14px; min-width: 580px; table-layout: auto !important; }
+}

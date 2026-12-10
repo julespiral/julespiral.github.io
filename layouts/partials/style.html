@@ -105,6 +105,11 @@ ul.refs { list-style: none; padding-left: 0; }
 @keyframes rat-renifle { from { transform: rotate(-5deg); } to { transform: rotate(5deg); } }
 @media (prefers-reduced-motion: reduce) { .rat-track { display: none; } }
 nav .lang a { margin-right: 0.6em; }
+.nav-barre { display: none; }
+/* Coupure des mots pour que le texte justifié reste régulier */
+p, main li { hyphens: auto; -webkit-hyphens: auto; }
+/* Jamais de coupure dans les noms et les liens */
+p a, main li a, em { hyphens: manual; -webkit-hyphens: manual; }
 @media screen and (min-width:1100px) {
   nav { position: absolute; top: 20px; left: 20px; margin: 0 !important; padding: 0; max-width: none; }
   /* Page CV : la page ne défile pas, seules les pages du CV défilent dans leur cadre */
@@ -137,7 +142,19 @@ nav .lang a { margin-right: 0.6em; }
   nav { font-size: 0.92rem; }
   nav ul { column-gap: 0.9em; }
   hr { margin-top: 0; }
-  p { text-align: left; }
+  p, main li { text-align: justify; }
+  /* Menu sandwich : le nom à gauche, le bouton à droite, les liens sous la barre une fois ouverts */
+  .nav-barre { display: flex; justify-content: space-between; align-items: center; }
+  .nav-nom { font-family: Georgia, "Times New Roman", Times, serif; font-size: 1.15rem; text-decoration: none; }
+  .nav-bouton { background: none; border: 0; padding: 8px 0 8px 12px; cursor: pointer; display: flex; flex-direction: column; gap: 5px; }
+  .nav-bouton span { display: block; width: 24px; height: 2px; background: var(--accent); transition: transform 0.2s, opacity 0.2s; }
+  nav.ouvert .nav-bouton span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  nav.ouvert .nav-bouton span:nth-child(2) { opacity: 0; }
+  nav.ouvert .nav-bouton span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  nav ul#nav-liens { display: none; flex-direction: column; row-gap: 0.55em; padding: 0.8em 0 0.2em 0 !important; }
+  nav.ouvert ul#nav-liens { display: flex; }
+  nav li.lang { margin-left: 0; }
+  nav .current { display: inline; position: static; }
   h1 { font-size: 1.85em; margin-bottom: 0.4em; }
   nav { margin-bottom: 1.6em; }
   .rat-track { display: none; }
