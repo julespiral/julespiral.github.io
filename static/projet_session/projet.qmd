@@ -19,6 +19,7 @@ format:
     embed-resources: true
     css: styles.css
     lightbox: true
+    include-after-body: retour.html
     grid:
       sidebar-width: 240px
       body-width: 880px

@@ -27,6 +27,8 @@ figure figcaption, .figure-caption { font-size: 14px; line-height: 1.35; text-al
 /* Même fond et même astérisque vert que julespiral.com */
 html, body { background: #FAFAF8; }
 #title-block-header h1.title::before { content: "✱ "; color: #3D481A; }
+#title-block-header h1.title.avec-retour::before { content: none; }
+.retour-accueil { color: #3D481A; text-decoration: none; }
 
 /* Coupure des mots pour que le texte justifié reste régulier, sauf dans les liens */
 main p, main li { hyphens: auto; -webkit-hyphens: auto; }

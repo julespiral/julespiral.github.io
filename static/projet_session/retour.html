@@ -1,0 +1,8 @@
+<script>
+// Le ✱ du titre ramène à l'accueil du site
+var titre = document.querySelector('#title-block-header h1.title');
+if (titre) {
+  titre.classList.add('avec-retour');
+  titre.insertAdjacentHTML('afterbegin', '<a class="retour-accueil" href="/fr/" aria-label="Accueil" title="Accueil">✱</a> ');
+}
+</script>
