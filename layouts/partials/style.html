@@ -151,7 +151,7 @@ p a, main li a, em { hyphens: manual; -webkit-hyphens: manual; }
   nav ul#nav-liens, nav hr { display: none; }
   /* L'étoile clignote trois fois à l'ouverture pour montrer qu'elle ramène à l'accueil */
   @keyframes clignote { 0%, 100% { opacity: 1; } 50% { opacity: 0.15; } }
-  @media (prefers-reduced-motion: no-preference) { .nav-retour { animation: clignote 0.9s ease-in-out 0.4s 3; } }
+  @media (prefers-reduced-motion: no-preference) { .nav-retour { animation: clignote 1.8s ease-in-out 0.4s 3; } }
   body:not(.accueil) nav, body.accueil:has(#moi:target) nav { margin: 0 !important; padding: 0; }
   /* L'astérisque du bouton de retour suffit : pas d'astérisque devant les titres, sauf sur l'écran d'accueil */
   /* Le ✱ cliquable se pose exactement à la place de l'astérisque du titre, qui reste invisible */
