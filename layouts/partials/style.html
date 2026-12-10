@@ -150,7 +150,7 @@ p a, main li a, em { hyphens: manual; -webkit-hyphens: manual; }
   .nav-retour { display: block; position: absolute; top: 14px; left: 16px; font-family: Georgia, "Times New Roman", Times, serif; font-size: calc(1.05 * 1.85rem); line-height: 1.25; color: var(--accent); text-decoration: none; z-index: 2; }
   nav ul#nav-liens, nav hr { display: none; }
   /* L'étoile clignote trois fois à l'ouverture pour montrer qu'elle ramène à l'accueil */
-  @keyframes clignote { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+  @keyframes clignote { 0%, 100% { opacity: 1; } 50% { opacity: 0.65; } }
   @media (prefers-reduced-motion: no-preference) { .nav-retour { animation: clignote 2.5s ease-in-out 0.4s 3; } }
   body:not(.accueil) nav, body.accueil:has(#moi:target) nav { margin: 0 !important; padding: 0; }
   /* L'astérisque du bouton de retour suffit : pas d'astérisque devant les titres, sauf sur l'écran d'accueil */
