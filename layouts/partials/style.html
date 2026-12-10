@@ -148,6 +148,9 @@ p a, main li a, em { hyphens: manual; -webkit-hyphens: manual; }
   /* Téléphone : pas d'en-tête ni de menu, un simple lien de retour vers l'accueil, qui sert de menu */
   .nav-retour { display: inline-block; font-size: 1.7rem; line-height: 1; color: var(--accent); text-decoration: none; padding: 6px 12px 6px 0; margin: 0 0 0.5em -2px; }
   nav ul#nav-liens, nav hr { display: none; }
+  /* L'astérisque du bouton de retour suffit : pas d'astérisque devant les titres, sauf sur l'écran d'accueil */
+  h1::before { content: none; }
+  body.accueil:not(:has(#moi:target)) h1::before { content: "✱ "; }
   nav li.lang { margin-left: 0; }
   nav .current { display: inline; position: static; }
   /* Version épurée sur téléphone */
