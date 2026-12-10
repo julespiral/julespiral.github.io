@@ -23,3 +23,7 @@ figure figcaption, .figure-caption { font-size: 14px; line-height: 1.35; text-al
 /* Références justifiées */
 #refs .csl-entry { text-align: justify; }
 #refs .csl-entry a { word-break: break-all; }
+
+/* Même fond et même astérisque vert que julespiral.com */
+html, body { background: #FAFAF8; }
+#title-block-header h1.title::before { content: "✱ "; color: #3D481A; }
