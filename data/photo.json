@@ -1,13 +1,13 @@
 {
-  "theme": "nasa",
-  "titre": "CTB 1 supernova remnant",
-  "auteur": "NASA (GSFC)",
-  "date": "2019-03-19",
-  "licence": "Domaine public",
-  "image": "https://images-assets.nasa.gov/image/ctb1cgpsvla/ctb1cgpsvla~medium.jpg",
-  "lien": "https://images.nasa.gov/details/ctb1cgpsvla",
-  "source": "NASA Image and Video Library",
-  "largeur": 0,
-  "hauteur": 0,
-  "jour": "2026-12-10"
+  "theme": "art",
+  "titre": "Christ and the Woman Taken in Adultery",
+  "auteur": "Gerbrand van den Eeckhout",
+  "date": "1650/74",
+  "licence": "CC0",
+  "image": "https://www.artic.edu/iiif/2/5110db43-3b23-42cd-6fa8-3d6160c520a8/full/843,/0/default.jpg",
+  "lien": "https://www.artic.edu/artworks/10276",
+  "source": "Art Institute of Chicago",
+  "largeur": 5047,
+  "hauteur": 3721,
+  "jour": "2026-12-11"
 }
