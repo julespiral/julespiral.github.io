@@ -12,6 +12,7 @@ description: Research interests, manuscripts, and research positions of Jules Pi
 ## Articles under review
 
 <ul class="refs">
+<li>Cloutier, A., Dufresne, Y., Foisy, L.-O. M., Pelletier, A., &amp; <strong>Piral, J.</strong> (2026). <em>Unequal Refugees? Asymmetric News Coverage of Syrian and Ukrainian Refugees in Canada, the United States, and the United Kingdom</em> [Manuscript submitted for publication, <em>International Communication Gazette</em>].</li>
 <li>Foisy, L.-O. M., Pelletier, C., Proulx, É., Cadieux, H., <strong>Piral, J.</strong>, Temporão, M., &amp; Dufresne, Y. (2026). <em>From Checkbox to Textbox: Can LLM-processed Open-Ended Questions Measure the Same Latent Factors as Traditional Closed-Ended Questions?</em> [Revise and resubmit, <em>Political Science Research and Methods</em>].</li>
 </ul>
 

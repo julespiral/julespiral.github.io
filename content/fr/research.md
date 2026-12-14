@@ -13,6 +13,7 @@ description: Thèmes de recherche, manuscrits et expérience de recherche de Jul
 ## Articles en révision
 
 <ul class="refs">
+<li>Cloutier, A., Dufresne, Y., Foisy, L.-O. M., Pelletier, A. et <strong>Piral, J.</strong> (2026). <em>Unequal Refugees? Asymmetric News Coverage of Syrian and Ukrainian Refugees in Canada, the United States, and the United Kingdom</em> [Manuscrit soumis, <em>International Communication Gazette</em>].</li>
 <li>Foisy, L.-O. M., Pelletier, C., Proulx, É., Cadieux, H., <strong>Piral, J.</strong>, Temporão, M. et Dufresne, Y. (2026). <em>From Checkbox to Textbox: Can LLM-processed Open-Ended Questions Measure the Same Latent Factors as Traditional Closed-Ended Questions?</em> [En révision (R&amp;R), <em>Political Science Research and Methods</em>].</li>
 </ul>
 
