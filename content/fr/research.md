@@ -13,7 +13,7 @@ description: Thèmes de recherche, manuscrits et expérience de recherche de Jul
 ## Articles en révision
 
 <ul class="refs">
-<li>Cloutier, A., Dufresne, Y., Foisy, L.-O. M., Pelletier, A. et <strong>Piral, J.</strong> (2026). <em>Unequal Refugees? Asymmetric News Coverage of Syrian and Ukrainian Refugees in Canada, the United States, and the United Kingdom</em> [Manuscrit soumis, <em>International Communication Gazette</em>].</li>
+<li>Cloutier, A., Dufresne, Y., Foisy, L.-O. M., Pelletier, A. et <strong>Piral, J.</strong> (2026). <em>Unequal Refugees? Asymmetric News Coverage of Syrian and Ukrainian Refugees in Canada, the United States, and the United Kingdom</em> [Manuscrit soumis, <em>International Communication Gazette</em>]. Auteurs par ordre alphabétique ; auteur correspondant.</li>
 <li>Foisy, L.-O. M., Pelletier, C., Proulx, É., Cadieux, H., <strong>Piral, J.</strong>, Temporão, M. et Dufresne, Y. (2026). <em>From Checkbox to Textbox: Can LLM-processed Open-Ended Questions Measure the Same Latent Factors as Traditional Closed-Ended Questions?</em> [En révision (R&amp;R), <em>Political Science Research and Methods</em>].</li>
 </ul>
 
@@ -36,6 +36,10 @@ description: Thèmes de recherche, manuscrits et expérience de recherche de Jul
 
 ## Expérience de recherche
 
+<p class="entry"><strong>Analyste de données, <a href="https://www.poltext.org/fr/agora-plus/" target="_blank" rel="noopener">Agora+</a></strong>, CAPP, Université Laval<br><span class="dates">Novembre 2026 à aujourd'hui · Sous la direction de Shannon Dinan et Yannick Dufresne</span></p>
+
+Développement de l'interface web d'Agora+, base de données des débats de l'Assemblée nationale du Québec, et enrichissement des fiches des députés.
+
 <p class="entry"><strong>Coordonnateur du panel du CAPP, projet <a href="https://www.datagotchi.com/" target="_blank" rel="noopener">Datagotchi</a></strong>, CAPP et CLESSN, Université Laval<br><span class="dates">Septembre 2026 à aujourd'hui · Sous la direction de Shannon Dinan et Yannick Dufresne</span></p>
 
 Coordination de la réactivation du panel du CAPP (environ 59 000 répondants) pendant la campagne électorale québécoise de 2026 ; rédaction et programmation d'un sondage bilingue sur Qualtrics et vérification de son encadrement éthique.
@@ -44,7 +48,7 @@ Coordination de la réactivation du panel du CAPP (environ 59 000 répondants) p
 
 Ajout des données de réseaux sociaux à la base de connaissances de *[Prof. Datagotchi](https://www.datagotchi.com/)*, un robot conversationnel fondé sur un grand modèle de langage qui renseigne les citoyens sur les promesses électorales ; communication et vulgarisation.
 
-<p class="entry"><strong>Auxiliaire de recherche, Vitrine démocratique</strong>, CAPP, Université Laval<br><span class="dates">Juin 2026 à aujourd'hui · Sous la direction de Shannon Dinan et Yannick Dufresne</span></p>
+<p class="entry"><strong>Analyste de données, <a href="https://vitrinedemocratique.com" target="_blank" rel="noopener">Vitrine démocratique</a></strong>, CAPP, Université Laval<br><span class="dates">Juin 2026 à aujourd'hui · Sous la direction de Shannon Dinan et Yannick Dufresne</span></p>
 
 Développement d'outils d'analyse textuelle automatisée qui alimentent un tableau de bord public sur la couverture médiatique, les promesses et les débats parlementaires au Québec.
 
