@@ -10,7 +10,7 @@ description: Thèmes de recherche, manuscrits et expérience de recherche de Jul
 - Grands modèles de langage en science politique, comme outils de recherche et comme sources de persuasion
 - Politique québécoise et canadienne
 
-## Articles en révision
+## Articles soumis et en révision
 
 <ul class="refs">
 <li>Cloutier, A., Dufresne, Y., Foisy, L.-O. M., Pelletier, A. et <strong>Piral, J.</strong> (2026). <em>Unequal Refugees? Asymmetric News Coverage of Syrian and Ukrainian Refugees in Canada, the United States, and the United Kingdom</em> [Manuscrit soumis, <em>International Communication Gazette</em>]. Auteurs par ordre alphabétique ; auteur correspondant.</li>
