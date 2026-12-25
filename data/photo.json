@@ -1,13 +1,13 @@
 {
-  "theme": "nasa",
-  "titre": "NASA's Hubble Universe in 3-D",
-  "auteur": "NASA (GSFC)",
-  "date": "2017-12-08",
-  "licence": "Domaine public",
-  "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002105/GSFC_20171208_Archive_e002105~orig.jpg",
-  "lien": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002105",
-  "source": "NASA Image and Video Library",
-  "largeur": 0,
-  "hauteur": 0,
-  "jour": "2026-12-24"
+  "theme": "art",
+  "titre": "Vase and Cover (one of a pair)",
+  "auteur": "Meissen Porcelain Manufactory",
+  "date": "c. 1720–25",
+  "licence": "CC0",
+  "image": "https://www.artic.edu/iiif/2/de01ef6b-ee2d-8c1d-c926-7226424e4b68/full/843,/0/default.jpg",
+  "lien": "https://www.artic.edu/artworks/102138",
+  "source": "Art Institute of Chicago",
+  "largeur": 1503,
+  "hauteur": 2250,
+  "jour": "2026-12-25"
 }
