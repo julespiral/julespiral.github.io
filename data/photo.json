@@ -1,13 +1,13 @@
 {
-  "theme": "art",
-  "titre": "Vase and Cover (one of a pair)",
-  "auteur": "Meissen Porcelain Manufactory",
-  "date": "c. 1720–25",
-  "licence": "CC0",
-  "image": "https://www.artic.edu/iiif/2/de01ef6b-ee2d-8c1d-c926-7226424e4b68/full/843,/0/default.jpg",
-  "lien": "https://www.artic.edu/artworks/102138",
-  "source": "Art Institute of Chicago",
-  "largeur": 1503,
-  "hauteur": 2250,
-  "jour": "2026-12-25"
+  "theme": "nasa",
+  "titre": "Supernova Remnant G54",
+  "auteur": "NASA/JPL-Caltech/CXC/ESA/NRAO/J. Rho (SETI Institute)",
+  "date": "2018-11-16",
+  "licence": "Domaine public",
+  "image": "https://images-assets.nasa.gov/image/PIA22569/PIA22569~medium.jpg",
+  "lien": "https://images.nasa.gov/details/PIA22569",
+  "source": "NASA Image and Video Library",
+  "largeur": 0,
+  "hauteur": 0,
+  "jour": "2026-12-26"
 }
